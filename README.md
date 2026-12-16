@@ -1,14 +1,234 @@
-# 시댄스 제작 가이드
+# 시드림 · 시댄스 제작 가이드
 
-**무엇을 보게 할지 정하고, 그 순간에 맞춰 카메라를 둔다.**  
-한 장면을 떠올리는 단계부터 프롬프트 작성, 다음 클립 연결, 실패한 장면 수정까지 한 문서에서 진행한다. 별도 프로그램이나 노트 보관함 없이 읽을 수 있다.
+**시드림에서 한 장을 정하고, 시댄스에서 그다음 순간을 만든다.** 필요한 부분부터 바로 복사해 쓸 수 있다. 가이드를 읽는 데 별도 설치나 노트 보관함은 필요 없다.
 
-[바로 쓰는 지시문](#start) · [장면 설계](#plan) · [참조 배정](#refs) · [프롬프트 문법](#write) · [카메라와 빛](#camera) · [촬영 질감](#looks) · [특수 연출](#recipes) · [완성 예문](#examples) · [검수와 수정](#review)
+| 만들고 싶은 것 | 시작할 곳 |
+|---|---|
+| 시드림 이미지 한 장 | [이미지 지시문](#still-start) → [생성·부분 수정](#still-edit) |
+| 같은 인물로 만드는 여러 장면 | [얼굴과 의상 기준](#sheets) → [포즈와 시점](#still-layout) |
+| 성인 가상 인물의 성애 장면 | [단계별 컷 구성·표정 변주·예문](#intimacy) |
+| 이미지 한 장에서 시작하는 영상 | [시드림에서 시댄스로](#handover) |
+| 시댄스 영상부터 시작 | [영상 지시문](#start) → [원테이크·멀티컷](#write) → [완성 예문](#examples) |
 
 이 글은 개인 연출 노트에서 반복해서 쓰던 판단 기준을 정리한 것이다. 시간과 분량은 작업 예시다. 실제로 쓸 수 있는 길이와 입력 방식은 선택한 제작 화면에서 확인한다. 아래 예문은 설명을 위해 새로 썼다.
 
+<a name="seedream"></a>
+## 시드림 | 기준 이미지에서 장면 한 장까지
+
+**한 장만 필요하다면** 아래 순서에서 장면 한 장을 만들고 검수하면 끝이다. **시댄스로 이어갈 때는** 동작이 완성되기 한 박자 전을 첫 프레임으로 고른다. 문이 열리는 영상이라면 손이 이미 손잡이를 잡았고 문은 아직 닫혀 있는 순간이다.
+
+[복사용 지시문](#still-start) · [인물과 의상 시트](#sheets) · [장면과 포즈](#still-layout) · [생성·편집 예문](#still-edit) · [성인 장면](#intimacy) · [영상 연결](#handover)
+
+<a name="still-start"></a>
+### 1. 시드림용 지시문
+
+아래 한국어 지시문은 프롬프트를 작성해 줄 대화형 도구에 넣는다. 받은 영어 본문을 시드림의 이미지 입력창에 붙여 넣는다. 이미 영어 예문을 골랐다면 바로 그 예문부터 써도 된다.
+
+```text
+시드림에서 쓸 이미지 프롬프트를 만들어 줘. 한 장에 들어갈 한순간을 정하고, 관객이 먼저 볼 것이 드러나게 설계해.
+새 그림이면 자세와 손의 접점, 인물과 소품의 배치, 시점과 프레임 경계, 빛이 닿는 곳과 그늘, 표면의 질감 순으로 적어.
+참조가 있으면 첨부 순서에 맞춰 각 사진에서 무엇을 보존할지 정해. 없는 자료에는 번호를 붙이지 마.
+수정이면 바꿀 한 부분과 유지할 부분을 한 문단에 써. 그 변화에 따라 옮겨 가는 그림자와 반사도 맞춰.
+시리즈라면 첫 기준 그림의 얼굴·색과 직전 채택본의 자세·소품을 각각 대조해.
+영상 시작용이면 동작 직전에서 멈추고 진행 방향에 여백을 남겨. 시간표와 카메라 이동 지시는 영상 단계에 따로 둬.
+기본 출력은 바로 복사할 영어 본문 한 개야. 검수를 요청하면 눈으로 대조할 항목을 한국어로 따로 적어.
+장면 — 원하는 화면비, 한순간의 행동, 유지할 특징을 여기에 적는다.
+```
+
+| 가지고 있는 자료 | 시작 방법 | 첫 장에서 결정할 것 |
+|---|---|---|
+| 문장만 있다 | 인물과 공간을 한 장에 배치한다. | 구도, 시선, 빛의 방향 |
+| 인물 원화가 있다 | 반복해서 그릴 인물은 아래 시트부터 만든다. | 변하지 않을 얼굴과 의상 |
+| 배경과 인물이 따로 있다 | 배경에 있는 수평선과 사람 크기를 먼저 읽는다. | 바닥·의자에 닿는 위치와 그림자 |
+| 이미 잘 나온 장면이 있다 | 그 장면을 기준으로 한 요소씩 편집한다. | 유지할 부분과 수정 범위 |
+
+<a name="sheets"></a>
+### 2. 반복 출연할 인물의 기준을 만들기
+
+**원화 대조 → 의상 확정 → 얼굴 시트 A → 의상 시트 B → 장면 시험** 순서로 진행한다. 한 번만 등장하는 인물은 필요한 단계만 쓴다.
+
+1. 가장 닮은 정면과 사선 얼굴을 고른다. 가르마 방향, 양 눈 간격, 턱선, 헤어 길이, 한쪽 귀걸이처럼 각도가 바뀌어도 유지할 특징을 적는다.
+2. 상의의 여밈, 하의 길이, 양말, 신발과 굽 높이, 액세서리를 나눠 본다. 원화에 보인 것과 새로 정한 것을 구별한다. 가려진 옷 뒷면은 임시안으로 두고 확정 후 전 컷에 적용한다.
+3. 두 시트를 가로 4:3으로 각각 만든다. 기존 연습에서는 2K를 기준으로 썼다. 두 칸의 배경은 같은 회색, 가운데에는 얇은 흰 선을 둔다. 표정과 자세를 중립으로 유지한다.
+
+| 시트 | 왼쪽 칸 | 오른쪽 칸 | 통과 기준 |
+|---|---|---|---|
+| A · 얼굴 | 정면, 정수리부터 가슴 위까지 | 얼굴을 안쪽으로 약 45도 돌린 모습 | 눈높이·머리 크기·헤어 길이가 같다. |
+| B · 의상 | 얼굴과 머리카락이 옷을 가리지 않는 정면 의상 마네킹 | 같은 인물과 복장의 뒷모습 전신 | 어깨·허리·무릎·발바닥의 높이가 좌우에서 맞는다. |
+
+B의 왼쪽은 오른쪽 머리 높이만큼 회색 여백을 둔다. 두 시트를 위아래로 합치면 네 면을 한눈에 볼 수 있다. **귀걸이처럼 비대칭인 특징은 인물 본인의 좌우**, 창문이나 소품은 **화면의 좌우**로 기록한다.
+
+<details>
+<summary>가상 인물로 만드는 시트 A와 B의 예문</summary>
+
+**A · 얼굴**　참조 없이 출발하는 가상의 32세 인물이다.
+
+```text
+A horizontal 4:3 character sheet in a clean 2.5D illustration style. Two equal panels share a neutral gray background and a thin white divider. Both show the same 32-year-old woman with a short black bob, a side part on her own left, straight brows and a small silver stud in her own right ear. She wears a navy work shirt with a narrow collar. Left panel, straight-on portrait. Right panel, turn her face about 45 degrees toward the center divider. Show the crown through the upper chest in both panels. Match the eye line and head size. Relaxed expression, soft even light.
+```
+
+**B · 의상**　A의 채택본을 첫 번째 참조로 넣었을 때 쓴다.
+
+```text
+Use Image 1 for the adult character's build, hair and navy collar. A horizontal 4:3 wardrobe sheet with two equal gray panels and a narrow white divider. On the left, display the full outfit from the front on a neutral dress form with clear gray space above the collar. On the right, show the adult character from behind, from the crown of her bob to the soles of her shoes. The navy work shirt has rolled cuffs and is tucked into straight tan trousers. Low white canvas shoes. Align the shoulders, waist, knees and soles across both panels. Keep the front seams fully visible.
+```
+
+검은 단발이 상의를 덮거나 신발 끝이 잘리면 그 칸부터 고친다. A와 B가 다르게 보이는 상태에서 장면을 여러 장 만들지 않는다.
+
+</details>
+
+<a name="still-layout"></a>
+### 3. 기준 인물을 장면에 놓기
+
+**참조를 넣는 순서**　아래는 이 가이드의 작업 순서다. 실제 첨부 순서가 바뀌면 번호도 맞춰 바꾼다.
+
+| 구성 | 이미지 1 | 이미지 2 | 이미지 3 | 이미지 4 |
+|---|---|---|---|---|
+| 일반 장면 | 공간·재질·광원 | 얼굴 A | 의상 B | 비움 |
+| 손·포즈가 어려운 장면 | 공간·재질·광원 | 자세 스케치 | 얼굴 A | 의상 B |
+| 앞 컷의 일부 수정 | 직전 채택본 | 필요할 때 최초 얼굴 A | 필요할 때 의상 B | 비움 |
+
+같은 방에서 카메라가 움직였다면 벽과 가구의 재질, 광원 위치만 가져온다. 같은 자리에서 표정만 바꿀 때는 수평선과 가구 모서리까지 고정한다. 시트의 회색 배경이나 정면 조명은 현장에 옮기지 않는다.
+
+**포즈 참조를 넣은 경우의 첫 문장**　위 표의 두 번째 구성처럼 네 장을 첨부했을 때만 쓴다. 프롬프트 첫 줄에 붙이고 그 아래에 원하는 순간을 적는다.
+
+```text
+Take the room, materials and direction of light from Image 1. Use Image 2 only for the pose, hand contact and framing. Match the adult face and hair to Image 3 and the wardrobe to Image 4. Rebuild the shadows where the hands touch the objects in this room.
+```
+
+**시점 선택**
+
+- **상대의 눈으로 볼 때**　먼저 상대가 앉았는지 서 있는지 정한다. 대화라면 정수리부터 허리까지, 두 손의 위치가 핵심이면 허벅지 중간까지 잡는다. 맞은편 인물은 렌즈를 본다. 시점 주인의 어깨나 얼굴이 한쪽에 들어오면 옆에서 지켜보는 구도가 된다.
+- **옆자리에 앉았을 때**　두 몸통은 같은 방향, 고개만 서로를 향한다. 가까운 어깨의 크기와 손이 닿을 거리를 먼저 맞춘다. 일어서는 다음 컷에는 수평선과 내려다보는 각도도 바뀐다.
+- **두 사람을 함께 볼 때**　누가 어느 쪽에 있고 누가 체중을 지탱하는지 적는다. 팔이 겹치면 어깨에서 팔꿈치, 손목, 손끝까지 각자 따라갈 수 있는 각도를 택한다.
+
+**손과 물체가 자꾸 어긋날 때**　결과와 같은 화면비·높이로 단순한 포즈 스케치를 만든다. 손목부터 손가락까지, 물체의 어느 면에 닿는지, 무엇이 앞을 가리는지를 표시한다. 같은 입력으로 포즈 참조 유무만 바꿔 보고 손과 물체, 관절 방향, 가구 원근, 얼굴 일치 여부를 각각 비교한다.
+
+<a name="still-edit"></a>
+### 4. 한 장을 만들고 수정하기
+
+**새 그림 · 세탁소**　이대로 한 장을 만들 수 있다. 이미 시트를 만들었다면 첫 문장에 실제 참조 번호와 가져올 특징을 추가한다.
+
+```text
+A single 16:9 still in a restrained 2.5D illustration style. A 32-year-old laundromat attendant with a short black bob and a navy work shirt is aligning two corners of a white towel. Her fingertips hold the nearer corner a finger's width short of the other. Her eyes are still on the cotton. Frame her from the waist up at standing eye level. Both hands sit in the lower third. The entrance is reflected in the window on screen right, with open space above the towel for her gaze to rise. Cool dawn light reaches the right cheek; the far cheek stays in gentle shadow. A warm strip above the table catches the raised fibers of the towel.
+```
+
+**수정 · 한 번에 한 행만 선택한다.** 첫 입력에는 방금 고른 장면을 넣는다. 아래의 두 번째 참조는 해당 행에서 요구하는 경우에만 첨부한다.
+
+| 수정 목적 | 복사할 편집문 |
+|---|---|
+| 손의 접점만 고치기 | In Image 1, place her right thumb on top of the near towel corner and her index finger underneath it. Keep the wrist angle, the other hand, her downward gaze and the window reflection fixed. Adjust the tiny contact shadow under the thumb. |
+| 인물만 바꾸기 | Keep the framing, room geometry and hand placement of Image 1. Use the adult character from Image 2 for the face, hair and clothing. Match the new figure to the light in Image 1, including the shadow below the chin and the reflection in the glass. |
+| 광원만 바꾸기 | Keep the pose, face, towel folds and crop of Image 1. Let the existing window on screen right cast cool evening light. Carry that change into the glass and the shadow under the hands. |
+| 화각만 넓히기 | Keep the camera in the same position as in Image 1 and use a wider field of view. Include the full width of the table and a little floor below it. Keep the hand positions, clothing, room layout and direction of light. |
+| 표정 한 단계만 바꾸기 | In Image 1, keep the head angle and shoulders fixed. Lift her gaze toward the reflected door on the right. Raise one corner of her mouth slightly. Keep both towel corners and the hands in their original positions. |
+
+마지막 행은 **반응 뒤의 컷**이다. 문종 소리에 처음 반응하는 영상을 만들 때는 눈이 아직 수건을 향한 그림을 첫 프레임으로 선택한다.
+
+**통과 기준**　최초 시트와는 얼굴·헤어·의상·선 굵기를, 직전 채택본과는 자세·소품·그림자·크롭을 대조한다. 수정이 누적돼 얼굴이 달라지면 가장 잘 맞았던 장면으로 돌아가 방금 요청한 변화만 다시 적용한다.
+
+
+<a name="intimacy"></a>
+### 5. 성인 간 성애 장면의 컷 설계
+
+<details>
+<summary>성인용 제작 지침 펼치기 · 7단계 구성, 표정 변주, 이미지 예문과 검수</summary>
+
+서로의 의사를 확인한 **가상의 성인 연인**을 전제로 한다. 두 사람이 어떻게 거리를 좁히고 누가 다음 행동을 선택하는지가 보이게 한다. 옷과 침구의 상태를 이어 주고, 얼굴·어깨·손을 중심으로 친밀감의 변화를 표현한다.
+
+#### 장면 목록을 먼저 만든다
+
+한 장면을 전부 그리기 전에 필요한 순간만 고른다. **상황은 지금 하는 행동**, **복장은 그 순간 남아 있는 옷의 상태**, **표정은 같은 자세에서 달라지는 감정**이다. 세 항목을 분리하면 ‘가운을 풀고 있는 중’과 ‘이미 느슨해진 가운을 입은 상태’를 구별할 수 있다.
+
+| 단계 | 한 장에 담을 순간 | 건너뛰면 어색해지는 연결 |
+|---|---|---|
+| ① 스킨십 | 한 사람이 손을 내밀고 상대가 스스로 잡는다. 가벼운 입맞춤 뒤 두 사람이 다시 가까워진다. | 서로의 시선을 확인하고 다음 접촉을 선택하는 순간 |
+| ② 탈의 | 한 사람이 자신의 가운 매듭을 반쯤 푼다. 안에 입은 잠옷과 느슨해진 띠가 보인다. | 손이 매듭에 닿은 채 옷 상태가 바뀌는 중간 컷 |
+| ③ 전희 · 받는 쪽 | 한 사람이 상대의 목덜미에 입을 맞춘다. 상대는 고개를 기울이고 손을 포갠다. | 입맞춤을 받는 사람의 반응과 아직 남아 있는 복장 |
+| ④ 전희 · 이끄는 쪽 | 앞에서 반응하던 사람이 먼저 상대의 뺨을 감싸 입맞춤을 돌려준다. | 어느 손이 누구의 얼굴에 닿는지 읽히는 각도 |
+| ⑤ 결합 | 침구 아래 함께 누운 두 사람의 어깨와 포갠 손, 서로를 향한 얼굴로 자세와 호흡을 전한다. | 자세가 바뀐 직후의 안정된 구도와 체중을 받치는 팔 |
+| ⑥ 절정 | 직전 자세를 유지한 채 가까운 얼굴, 감긴 눈, 손끝에 모이는 힘으로 감정의 정점을 잡는다. | 앞 컷과 같은 쪽에 놓인 손과 어깨, 반응을 읽을 수 있는 표정 컷 |
+| ⑦ 여운과 돌봄 | 맞잡은 손이 풀리고 숨을 고른다. 상대가 이불을 어깨까지 올려 준다. | 일상으로 넘어가기 전 함께 쉬는 한 장 |
+
+**다섯 장으로 줄인다면**　스킨십 → 옷의 상태가 바뀌는 순간 → 서로 이끄는 입맞춤 → 침구 속 가까운 표정 → 숨을 고르는 여운. 장면에 필요하지 않은 단계는 생략한다. 한번 정한 동선과 복장 변화는 다음 컷에 반영한다.
+
+#### 한 자세에 표정 세 장을 붙인다
+
+예를 들어 같은 침대, 같은 베개, 같은 옆모습을 유지한 채 얼굴과 손끝만 다르게 만든다. 아래 세 변주는 각각 동일한 채택본에서 출발한다.
+
+| 변주 | 눈과 입 | 손과 어깨 |
+|---|---|---|
+| 옅게 | 상대 눈을 바라보고 입술이 살짝 벌어진다. | 손가락이 상대 손등에 가볍게 얹혀 있다. |
+| 짙게 | 눈이 감기고 미간에 짧은 주름이 잡힌다. | 맞잡은 손에 힘이 들어가며 어깨가 조금 올라간다. |
+| 풀리며 | 눈꺼풀이 편안해지고 입가에 작은 미소가 남는다. | 손가락 사이가 느슨해지고 어깨가 베개에 내려앉는다. |
+
+표정만으로 동의를 추정하지 않는다. 두 사람의 의사와 행동을 먼저 설정한다. 불편함이나 물러남이 보이면 접촉을 멈추고 거리를 둔다. 두려움이나 통증처럼 읽히는 그림은 의도한 친밀감이 전달되지 않은 것으로 보고 다시 고른다.
+
+#### 한 장면을 세 장으로 만드는 예
+
+**공통 구도**　32세 여성 A는 화면 왼쪽, 35세 남성 B는 오른쪽이다. A의 짙은 청록색 잠옷, B의 회색 잠옷, 왼쪽 스탠드, 남색 이불을 유지한다. 인물의 손을 설명할 때는 화면 방향과 구분해 각자의 오른손·왼손을 적는다.
+
+**A · 입맞춤 직전**　새 이미지로 시작한다.
+
+```text
+A single 16:9 frame from an intimate 2.5D illustrated romance. Two fictional adult partners sit on a bed after agreeing to a kiss. On screen left, a 32-year-old woman with a short black bob wears deep teal pajamas. On screen right, a 35-year-old man with dark curls wears a gray pajama shirt. He offers his left hand, palm up, and she rests her right hand in his. They lean equally toward each other, eyes meeting across a small gap. A navy quilt lies across their laps. Seated eye height, waist-up two-shot, both hands visible. A bedside lamp at screen left paints a soft amber edge along their profiles.
+```
+
+**B · 친밀한 순간의 표정**　A를 이미지 1로 넣는다. 여기서는 앉은 자세에서 누운 자세로 바꾸므로 새 구도를 먼저 확정한다.
+
+```text
+Use Image 1 for the two adult partners, their hair, pajamas, quilt and bedside light. Frame them from above as they lie on their sides facing each other, the woman on screen left and the man on screen right. The navy quilt covers them to the shoulders. Their foreheads touch. Her right hand and his left are clasped on the pillow just below their chins, clear of both faces. Their eyes are gently closed and the slight tension in their interlaced fingers carries the intensity of the moment. Keep both profiles distinct, the warm light coming from frame left and the illustrated shading consistent with Image 1.
+```
+
+**C · 여운**　B의 채택본을 새 이미지 1로 넣는다. 바꾸는 부분을 표정과 손에 한정한다.
+
+```text
+Keep both adult partners in the same positions as Image 1. Preserve the camera height, the two profiles, the folds of the navy quilt and the amber bedside light. Relax the woman's brow and let a small smile settle at the corners of her mouth. Their fingers now rest loosely together in the same place on the pillow. Keep the natural contact shadows between the hands.
+```
+
+이 세 장은 주요 순간을 고르는 콘티 예시다. A와 B 사이의 자세가 크게 바뀌므로 연속 동작이 필요하면 **앉은 채 손을 잡은 모습 → 한 사람이 팔꿈치로 몸을 받치며 기대는 중간 자세 → 나란히 누운 모습**을 먼저 잇는다. B와 C는 같은 구도에서 표정과 손의 힘만 바뀌므로 한 클립 안에서 연결하기 쉽다.
+
+#### 반려하고 다시 만들 기준
+
+- **동작의 주체가 바뀜**　누가 먼저 움직이고 상대가 어떻게 응하는지 두 문장으로 나눈다. 보는 사람이 누구인지도 고정한다.
+- **몸이 겹쳐 손의 주인이 불분명함**　두 사람이 덜 겹치는 사선이나 옆면으로 돌린다. 어깨에서 손끝까지 이어지는 간단한 스케치로 다시 확인한다.
+- **가까이 잡을수록 장면을 알아보기 어려움**　먼저 두 사람과 손을 함께 담는다. 접촉과 반응이 모두 읽힐 때에만 더 가까이 잡는다.
+- **옷·소품이 이전 상태로 돌아감**　직전 채택본의 옷깃, 단추, 이불 끝, 손의 위치를 다시 대조한다. 새 상태는 한 컷에서 하나씩 도입한다.
+- **한 단계의 그림이 다음 단계까지 반복됨**　표정만 교체할 수 있는지, 자세 전환이나 여운 컷이 빠졌는지 먼저 확인한다.
+
+</details>
+
+<a name="handover"></a>
+### 6. 시드림에서 시댄스로 넘기는 법
+
+1. **첫 장 선택**　시선이 옮겨가거나 손이 닿기 전 그림을 고른다. 다음 행동이 향할 방향에 화면 여백이 있어야 한다.
+2. **유지할 것 표시**　화면비, 인물 크기, 손·소품 위치, 주광 방향, 변하지 않을 배경 기준점 두 개를 적는다.
+3. **움직임만 추가**　첫 장을 실제로 첨부했다면 이미 보이는 외형의 반복을 줄인다. 무엇 때문에, 어느 순간에, 무엇이 달라지는지를 쓴다.
+4. **영상 검수**　처음·중간·끝을 비교한다. 처음부터 손의 모양이 틀리면 기준 이미지를, 시작은 맞고 도중에 틀어지면 해당 시간 구간의 지시를 고친다.
+
+**세탁소 예시**　위에서 채택한 정지 화면을 첫 프레임으로 넣고 아래 문장을 쓴다. 그림 참조 없이 처음부터 만들 때는 [독립형 예문 A](#example-a)를 쓴다.
+
+```text
+Six seconds, 16:9, one continuous locked shot. Start from the supplied still. Preserve the illustrated shading, the reflected entrance on screen right and the position of the folding table.
+
+0–2s. She draws the near corner of the towel a little closer to the other corner. Both hands stay in the lower third.
+2–4s. The door chime rings once. Her fingers pause just before the edges meet. A strip of cool light crosses the cotton.
+4–6s. Her gaze lifts toward the reflection on screen right. A small smile appears. The two corners remain slightly uneven.
+
+Sound. A steady dryer hum beneath the single chime.
+```
+
+[시댄스 연출 지침으로 이동](#start) · [결과가 어긋날 때](#review)
+
+---
+
+
 <a name="start"></a>
-## 바로 쓰는 지시문
+## 시댄스 | 바로 쓰는 영상 지시문
+
+아래 한국어 지시문을 대화형 도구에 넣고, 완성된 프롬프트는 시댄스에서 사용한다. [시드림의 세탁소 첫 장을 쓰는 6초 예문](#handover)은 따로 준비돼 있다.
+
+[장면 설계](#plan) · [참조 배정](#refs) · [프롬프트 문법](#write) · [카메라와 빛](#camera) · [촬영 질감](#looks) · [특수 연출](#recipes) · [완성 예문](#examples) · [검수와 수정](#review)
 
 아래 문단을 복사한 뒤 마지막 줄에 만들고 싶은 장면을 한두 문장으로 적는다.
 
